@@ -1,0 +1,83 @@
+/* 전체 화면 설정 */
+.App {
+  text-align: center;
+  margin: 0;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Pretendard", "Noto Sans KR", sans-serif;
+  color: white;
+  transition: background-image 0.5s ease-in-out;
+}
+
+/* overlay */
+.overlay {
+  background-color: rgba(0, 0, 0, 0.6);
+  padding: 60px 70px;
+  border-radius: 25px;
+  max-width: 800px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;          /* 요소 사이 간격 */
+  align-items: center; /* ← 요소 전체 가운데 정렬 */
+}
+
+
+/* 제목 */
+h1 {
+  margin-bottom: 0;
+  font-size: 2.2rem;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+  letter-spacing: 1px; /* 글자 간격 */
+}
+
+/* subtitle */
+.subtitle {
+  font-size: 1.1rem;
+  color:  #d1c4e9;
+  margin-bottom: 0;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+  letter-spacing: 0.5px;
+}
+
+/* 명언 */
+.quote {
+  font-size: 1.6rem;
+  line-height: 1.6;   /* 줄 간격 */
+  margin-bottom: 0;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.8);
+  letter-spacing: 0.5px;
+}
+
+/* 명언 출처 */
+.author {
+  font-size: 1.1rem;
+  color: #d1c4e9;
+  margin-bottom: 0;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+  letter-spacing: 0.5px;
+}
+
+/* 버튼 */
+button {
+  width: 120px;           /* 버튼 가로 고정 */
+  height: 45px;           /* 버튼 세로 고정 */
+  background-color: #9c7be4;
+  border: none;
+  border-radius: 10px;    /* 모서리 둥글게 */
+  color: white;
+  font-size: 1.1rem;      /* 글자 크기 */
+  cursor: pointer;
+  transition: 0.2s;
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;    /* 글자 가운데 정렬 */
+}
+
+button:hover {
+  background-color: #7853ca;
+}
+
